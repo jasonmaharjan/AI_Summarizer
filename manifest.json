@@ -1,0 +1,25 @@
+{
+    "name": "AI-Summarizer",
+    "description": "Extension to summarize selected text",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": "PAW.png"
+    },
+    "permissions": ["contextMenus", "scripting", "storage", "activeTab"],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ],
+    "icons": {
+        "16": "PAW.png",
+        "48": "PAW.png",
+        "128": "PAW.png"
+    }
+}

@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    width: 500px;
+    padding: 40px;
+    background: linear-gradient(
+        to bottom right,
+        rgb(255, 219, 172),
+        rgb(199, 178, 255)
+    );
+    color: rgb(107, 104, 104);
+    border: none;
+    font-size: 14px;
+}
+
+h2 {
+    margin-bottom: 4px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#input-container {
+    margin: 8px 0;
+}
+
+input {
+    width: 100%;
+    margin: 4px auto;
+    padding: 10px;
+    border-radius: 4px;
+    color: rgb(96, 92, 92);
+    border: none;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 219, 172, 0.5);
+}
+
+#btn-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    margin: 4px 0;
+}
+
+button {
+    flex: 1 1 0;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 10px;
+    background-color: rgb(145, 126, 204);
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+    background-color: rgb(130, 113, 191);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+li {
+    margin: 3px 0;
+}
